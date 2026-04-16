@@ -1,0 +1,38 @@
+.selectLabel {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.labelText {
+  font-size: 0.77rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.select {
+  min-width: 200px;
+  height: 48px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0 14px;
+  outline: none;
+}
+
+.select:focus {
+  border-color: color-mix(in srgb, var(--brand), #ffffff 15%);
+}
+
+@media (max-width: 768px) {
+  .selectLabel {
+    width: 100%;
+  }
+
+  .select {
+    width: 100%;
+    min-width: 0;
+  }
+}
